@@ -9,6 +9,7 @@ extra_css:
 extra_js:
   - /assets/abbay/js/abbay.js
 github_url: https://github.com/mobyleOfficial/AbbayiOS
+play_url: https://play.google.com/store/apps/details?id=com.mobyle.abbay
 # The App Store Support URL points at this page; the #support section below is what it promises.
 support_form_url_en: https://forms.gle/CXPihChmJakqjkTdA
 support_form_url_pt: https://forms.gle/C3vpmv7hiMXATCTH6
@@ -74,15 +75,22 @@ support_email: support@mobyleapps.com
           <span class="i18n" lang="en">Thousands of classics read by LibriVox volunteers. Download them, listen offline and pick up right where you left off.</span>
           <span class="i18n" lang="pt-BR">Milhares de clássicos lidos pelos voluntários do LibriVox. Baixe, ouça offline e continue exatamente de onde parou.</span>
         </p>
-        <!-- Apple's official badge (developer.apple.com, US-UK artwork, unmodified), linking to Abbay's
-             App Store page without a country, so each visitor lands on their own store. -->
-        <a class="store-badge" href="https://apps.apple.com/app/abbay/id6826877030">
-          <img src="{{ '/assets/abbay/img/download-on-the-app-store.svg' | relative_url }}" width="162" height="54" alt="">
-          <span class="visually-hidden"><span class="i18n" lang="en">Download on the App Store</span><span class="i18n" lang="pt-BR">Baixar na App Store</span></span>
-        </a>
+        <div class="store-badges">
+          <!-- Apple's official badge (developer.apple.com, US-UK artwork, unmodified), linking to Abbay's
+               App Store page without a country, so each visitor lands on their own store. -->
+          <a class="store-badge" href="https://apps.apple.com/app/abbay/id6826877030">
+            <img src="{{ '/assets/abbay/img/download-on-the-app-store.svg' | relative_url }}" width="162" height="54" alt="">
+            <span class="visually-hidden"><span class="i18n" lang="en">Download on the App Store</span><span class="i18n" lang="pt-BR">Baixar na App Store</span></span>
+          </a>
+          <!-- Google's official badge (play.google.com/intl/en_us/badges), unmodified, one per language. -->
+          <a class="store-badge store-badge--play" href="{{ page.play_url }}">
+            <img class="i18n" lang="en" src="{{ '/assets/abbay/android/img/get-it-on-google-play-en.png' | relative_url }}" width="646" height="250" alt="Get it on Google Play">
+            <img class="i18n" lang="pt-BR" src="{{ '/assets/abbay/android/img/get-it-on-google-play-pt.png' | relative_url }}" width="646" height="250" alt="Disponível no Google Play">
+          </a>
+        </div>
         <p class="ab-hero__note">
-          <span class="i18n" lang="en">For iPhone. Free, no account needed.</span>
-          <span class="i18n" lang="pt-BR">Para iPhone. Grátis, sem precisar de conta.</span>
+          <span class="i18n" lang="en">For iPhone and Android. Free, no account needed. <a href="{{ '/abbay/android/' | relative_url }}">Abbay for Android</a></span>
+          <span class="i18n" lang="pt-BR">Para iPhone e Android. Grátis, sem precisar de conta. <a href="{{ '/abbay/android/' | relative_url }}">Abbay para Android</a></span>
         </p>
       </div>
       <div class="ab-hero__device">
